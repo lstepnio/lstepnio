@@ -1,6 +1,6 @@
 ![Snowy Colorado peaks at blue hour, with a chickadee above copper circuit trails.](assets/blue-hour.png)
 
-## Packets, pixels, and practical inventions.
+## Packets, pixels, pistons, and patents.
 
 I'm Luke, a Colorado-based engineering leader. I love what I do, and I approach life with *Awe*.
 
