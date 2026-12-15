@@ -12,6 +12,11 @@ I also have a couple of U.S. patents that came from questioning why data caps sh
 
 [US 11,523,002](https://patents.google.com/patent/US11523002B2/en) · [US 12,052,385](https://patents.google.com/patent/US12052385B2/en)
 
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lstepnio/lstepnio/main/assets/blue-hour/hotwire-portrait.webp">
+  <img align="right" src="assets/blue-hour/hotwire-miami.webp" width="44%" alt="Me in my Hotwire hard hat during a site visit in Miami">
+</picture>
+
 These days, I lead some pretty awesome engineering and operations teams at [Hotwire Communications](https://hotwirecommunications.com/), a fiber provider backed by private equity. One long-term agreement can put us on the hook for every home in a community.
 
 I love helping cool people solve hard problems. How do we scale the network and the teams behind it without losing sight of the one house where the Wi-Fi is down?
