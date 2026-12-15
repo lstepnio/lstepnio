@@ -52,6 +52,7 @@ Software-defined radio, Linux, Solaris, embedded systems, CPE, and figuring out 
 **I love what I do. I approach life with *Awe*.**
 
 <p align="center">
-  <img src="assets/blue-hour/pines.webp" width="100%" alt="Illustration of a log house among tall pines at dusk, with lights along the deck and a chickadee on a branch."><br>
+  <img src="assets/blue-hour/colorado-lake.webp" width="49%" alt="A Colorado alpine lake surrounded by rocky ridges and patches of snow">
+  <img src="assets/blue-hour/fj-cruiser.webp" width="49%" alt="A blue Toyota FJ Cruiser parked among the pines with the driver's door open"><br>
   <em>My little corner of Colorado.</em>
 </p>
