@@ -42,7 +42,7 @@ Putting a Hemi in a Jeep creates some interesting problems. One of mine was gett
 
 ### Things I nerd out about
 
-Software-defined radio, Linux, embedded systems, and CPE. I have a particular fascination with figuring out how things communicate, especially when nobody left any documentation.
+Software-defined radio, Linux, Solaris, embedded systems, and CPE. I have a particular fascination with figuring out how things communicate, especially when nobody left any documentation.
 
 Lately, I've been spending a fair amount of time building out my own on-prem AI infrastructure and seeing how far I can push it.
 
