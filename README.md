@@ -10,6 +10,12 @@ I'm also a car guy. I like reverse engineering and modifying automotive hardware
 
 My other interests include Linux, embedded software, software-defined radio (SDR), and customer premises equipment (CPE). Lately I've been experimenting with on-prem AI.
 
+### Telecom patents
+
+Why should a data cap stay fixed when network usage changes? My co-inventors and I developed a way to adjust data limits based on average subscriber usage and the share of subscribers who exceed a threshold.
+
+That work led to two U.S. patents for **Dynamic Bandwidth Service Limits** — [11,523,002 (2022)](https://patents.google.com/patent/US11523002B2/en) and [12,052,385 (2024)](https://patents.google.com/patent/US12052385B2/en).
+
 ### Selected projects
 
 | Project | What I built |
