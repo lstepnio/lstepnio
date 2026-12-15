@@ -1,0 +1,14 @@
+![Luke Stepniowski. Packets, pixels, and practical inventions.](assets/profile-banner.png)
+
+I'm Luke, a Colorado-based engineering leader who still likes a good packet capture. I build network tools, small devices, and self-hosted software. Lately I've been experimenting with on-prem AI.
+
+### Selected projects
+
+| Project | What I built |
+| --- | --- |
+| [**Emviary**](https://github.com/lstepnio/Emviary) | A Colorado bird and wildlife frame built as a gift. The e-paper display holds its last image without power. |
+| [**eGauge**](https://github.com/lstepnio/ESP32OBD2) | A round OBD-II gauge with an Android companion for configuring readings, displays, and alerts. The gauge runs on its own after setup. |
+| [**WiFry**](https://github.com/lstepnio/WiFry) | A Raspberry Pi appliance that intentionally makes networks misbehave so you can reproduce and diagnose IP video problems. |
+| [**SudoAI**](https://github.com/lstepnio/SudoAI) | An audio-first meeting capture experiment for macOS and Android, with offline queues and a self-hosted library for searching transcripts and reviewing cited summaries. |
+
+I also built [StarlinkDash](https://github.com/lstepnio/StarlinkDash), a dashboard for Starlink telemetry, dropouts, and WAN failover.
