@@ -35,13 +35,11 @@ Lately, I've been building out my own on-prem AI infrastructure, running local l
 
 **[Emviary](https://emviary.majjix.com/)** started as a gift for a girl I love. I wanted to bring a little of Colorado indoors for her. Local bird sightings help choose the artwork on an e-paper display. Pull the battery and the birds stay right where they are.
 
-<img align="left" src="assets/blue-hour/jeep-garage.webp" width="49%" alt="Me standing in the empty engine bay of my Jeep during the Hemi swap">
+<img src="assets/blue-hour/jeep-garage.webp" width="49%" alt="Me standing in the empty engine bay of my Jeep during the Hemi swap"> <img src="assets/blue-hour/jeep-creek.webp" width="49%" alt="My olive-green Jeep climbing over boulders in a forest creek">
 
 I'm also a car guy. I love reverse engineering automotive hardware and software and putting engines in vehicles they have absolutely no business being in. My daily driver is closing in on 300,000 miles.
 
 Putting a Hemi in my Jeep left me with two diagnostic ports and a desire to see everything on one gauge. That's how **[eGauge](https://egauge.majjix.com/)** started.
-
-<br clear="both">
 
 I do a lot of this for fun. **Imagine what I could do if you hired me.**
 
