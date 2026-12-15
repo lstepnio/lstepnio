@@ -2,7 +2,7 @@
 
 ## Packets, pixels, pistons, and patents.
 
-I'm Luke. I live in Colorado and I'm a single dad to the two coolest kids ever.
+I'm Luke. I live in Colorado and I'm dad to the two coolest kids ever.
 
 I've spent most of my career in telecom. I helped launch high-speed internet and Voice over IP (VoIP) services in the United States, and I've worked on IP video delivery. Over the years, I've built everything from the Wi-Fi routers and set-top boxes in people's homes to the networks, data centers, and systems behind them.
 
