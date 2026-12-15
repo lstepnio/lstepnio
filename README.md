@@ -2,7 +2,9 @@
 
 ## Packets, pixels, and practical inventions.
 
-I'm Luke, a Colorado-based engineering leader who still likes a good packet capture. I build network tools, small devices, and self-hosted software.
+I'm Luke, a Colorado-based engineering leader. I love what I do, and I approach life with *Awe*.
+
+I build network tools, small devices, and self-hosted software. I still like a good packet capture.
 
 I'm also a car guy. I like reverse engineering and modifying automotive hardware and software, and I have a soft spot for putting engines in vehicles they were never meant for.
 
