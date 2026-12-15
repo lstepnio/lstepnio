@@ -4,7 +4,9 @@
 
 I'm Luke. I live in Colorado and I'm dad to the two coolest kids ever.
 
-I've spent most of my career in telecom. I helped launch high-speed internet and Voice over IP (VoIP) services in the United States, and I've worked on IP video delivery. Over the years, I've built everything from the Wi-Fi routers and set-top boxes in people's homes to the networks, data centers, and systems behind them.
+I've spent most of my career in telecom. I helped launch high-speed internet and Voice over IP (VoIP) services in the United States, and I've worked on IP video delivery.
+
+The Wi-Fi routers, video set-top boxes, and other customer premises equipment (CPE) I helped build have reached 30 million homes. I've also built the networks, data centers, and systems behind them.
 
 Keeping people connected has occasionally meant jumping fences to keep telecom services up and diverting fuel to generators during a hurricane. Neither was in the job description.
 
@@ -38,7 +40,7 @@ Putting a Hemi in a Jeep creates some interesting problems. One of mine was gett
 
 ### Things I nerd out about
 
-Software-defined radio, Linux, embedded systems, and customer premises equipment (CPE). I have a particular fascination with figuring out how things communicate, especially when nobody left any documentation.
+Software-defined radio, Linux, embedded systems, and CPE. I have a particular fascination with figuring out how things communicate, especially when nobody left any documentation.
 
 Lately, I've been spending a fair amount of time building out my own on-prem AI infrastructure and seeing how far I can push it.
 
