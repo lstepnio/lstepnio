@@ -18,6 +18,12 @@ Outside of work, I'm usually building something, reverse engineering something, 
 
 I love what I do. I approach life with *Awe*.
 
+### What I'm building with AI
+
+I wanted to know how much I could run on my own hardware. That turned into an on-prem AI stack for coding, search, and speech recognition. I compare local and cloud models on the same tasks and track how often they get it right, how long they take, and what each run costs.
+
+I can usually remember that we made a decision. Good luck getting me to remember which meeting. That's why I built [**SudoAI**](https://github.com/lstepnio/SudoAI). I can search my meeting transcripts and ask a question like *What date did we agree on?* The answer links back to the exact spot in the transcript so I can check it myself.
+
 ### Telecom patents
 
 I never quite understood why data caps should stay the same when network capacity and subscriber behavior are constantly changing.
@@ -37,14 +43,11 @@ Putting a Hemi in a Jeep creates some interesting problems. One of mine was gett
 ### Other things I've built
 
 - [**WiFry**](https://github.com/lstepnio/WiFry) — A Raspberry Pi appliance that makes networks misbehave on purpose. Because reproducing an intermittent video problem is half the battle.
-- [**SudoAI**](https://github.com/lstepnio/SudoAI) — My experiment in making meetings searchable, with recording, transcription, and a self-hosted library.
 - [**StarlinkDash**](https://github.com/lstepnio/StarlinkDash) — Because apparently having internet access in the woods wasn't enough. I needed to monitor it, too.
 
 ### Things I nerd out about
 
 Software-defined radio, Linux, Solaris, embedded systems, and CPE. I have a particular fascination with figuring out how things communicate, especially when nobody left any documentation.
-
-Lately, I've been spending a fair amount of time building out my own on-prem AI infrastructure and seeing how far I can push it.
 
 <p align="center">
   <img src="assets/pines.webp" width="600" alt="Illustration of a log house among tall pines at dusk, with lights along the deck and a chickadee on a branch."><br>
