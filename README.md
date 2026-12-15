@@ -35,3 +35,8 @@ I came up with a way to adjust the cap based on average usage and the percentage
 - [**WiFry**](https://github.com/lstepnio/WiFry) runs on a Raspberry Pi. I use it to make networks misbehave on purpose so I can reproduce IP video problems.
 - [**SudoAI**](https://github.com/lstepnio/SudoAI) records meetings on macOS and Android and links each summary back to the transcript.
 - [**StarlinkDash**](https://github.com/lstepnio/StarlinkDash) shows me when the dish drops out and whether the backup connection took over.
+
+<p align="center">
+  <img src="assets/pines.webp" width="600" alt="Illustration of a log house among tall pines at dusk, with lights along the deck and a chickadee on a branch."><br>
+  <em>My little corner of Colorado.</em>
+</p>
