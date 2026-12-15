@@ -6,6 +6,8 @@ I'm Luke. I live in Colorado, lead engineering teams, and still get excited abou
 
 I love what I do, and I approach life with *Awe*. I've never outgrown the urge to take things apart to see how they work. Sometimes that means reverse engineering the software in a car. Sometimes it means putting a different engine in a perfectly good Jeep.
 
+My daily driver is closing in on 300,000 miles.
+
 ### From the workbench
 
 <a href="https://emviary.majjix.com/"><img src="assets/emviary.jpg" alt="Emviary, my wooden e-paper frame showing an American crow and a mallard" width="46%"></a> <a href="https://egauge.majjix.com/"><img src="assets/egauge.webp" alt="eGauge product illustration with the gear and engine speed display" width="52%"></a>
