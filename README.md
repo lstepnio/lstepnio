@@ -12,7 +12,9 @@ I also have a couple of U.S. patents that came from questioning why data caps sh
 
 [US 11,523,002](https://patents.google.com/patent/US11523002B2/en) · [US 12,052,385](https://patents.google.com/patent/US12052385B2/en)
 
-These days, I lead some pretty awesome engineering and operations teams. I love helping cool people solve hard problems.
+These days, I lead some pretty awesome engineering and operations teams at [Hotwire Communications](https://hotwirecommunications.com/), a fiber provider backed by private equity. One long-term agreement can put us on the hook for every home in a community.
+
+I love helping cool people solve hard problems. How do we scale the network and the teams behind it without losing sight of the one house where the Wi-Fi is down?
 
 I also love writing software, building hardware, and digging through telemetry. I'm a big believer in continuous improvement and still get excited about a good packet capture.
 
@@ -35,6 +37,8 @@ I'm also a car guy. I love reverse engineering automotive hardware and software 
 Putting a Hemi in my Jeep left me with two diagnostic ports and a desire to see everything on one gauge. That's how **[eGauge](https://egauge.majjix.com/)** started.
 
 <br clear="both">
+
+I do a lot of this for fun. **Imagine what I could do if you hired me.**
 
 ### Things I nerd out about
 
