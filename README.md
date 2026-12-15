@@ -4,7 +4,7 @@
 
 I'm Luke. I live in Colorado and I'm dad to the two coolest kids ever.
 
-I've spent most of my career in telecom. I helped launch high-speed internet and VoIP in the United States and have worked extensively in IP video delivery. The Wi-Fi routers, set-top boxes, and other CPE I've helped build have reached 30 million homes. I've also built the networks, data centers, and systems behind them.
+I've spent most of my career in telecom. I helped launch high-speed internet and VoIP in the United States and have worked extensively in IP video delivery. The Wi-Fi routers, set-top boxes, and other CPE I've helped build have reached 30M+ homes. I've also built the networks, data centers, and systems behind them.
 
 I've jumped fences to keep telecom services running and broken locks to get them back up. During a hurricane, I diverted fuel to generators. I've even been shot at by farmers. None of that was in the job description.
 
