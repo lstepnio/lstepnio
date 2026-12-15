@@ -1,4 +1,6 @@
-![Luke Stepniowski. Packets, pixels, and practical inventions.](assets/profile-banner.png)
+![Snowy Colorado peaks at blue hour, with a chickadee above copper circuit trails.](assets/blue-hour.png)
+
+## Packets, pixels, and practical inventions.
 
 I'm Luke, a Colorado-based engineering leader who still likes a good packet capture. I build network tools, small devices, and self-hosted software. Lately I've been experimenting with on-prem AI.
 
