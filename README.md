@@ -2,7 +2,9 @@
 
 ## Packets, pixels, pistons, and patents.
 
-I'm Luke. I live in Colorado, lead awesome engineering and operations teams, and get excited about a good packet capture.
+I'm Luke. I live in Colorado, lead awesome engineering and operations teams in telecom, and get excited about a good packet capture.
+
+I helped launch high-speed data (HSD) services in the U.S. I've jumped fences to keep the network up. During a hurricane, I diverted fuel to keep our generators running.
 
 I love what I do, and I approach life with *Awe*. I've never outgrown the urge to take things apart to see how they work. Sometimes that means reverse engineering the software in a car. Sometimes it means putting a different engine in a perfectly good Jeep.
 
