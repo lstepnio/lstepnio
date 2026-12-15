@@ -10,7 +10,9 @@ The Wi-Fi routers, video set-top boxes, and other customer premises equipment (C
 
 Keeping people connected has occasionally meant jumping fences to keep telecom services up and diverting fuel to generators during a hurricane. Neither was in the job description.
 
-These days, I lead some pretty awesome engineering and operations teams. I love writing software, especially when there's hardware on the other end of it. I still get excited about a good packet capture and have spent an unreasonable amount of time trying to figure out why two perfectly good devices refuse to talk to each other.
+These days, I lead some pretty awesome engineering and operations teams. I'm big on continuous improvement, which is probably why I love telemetry so much. *We made a change. How do we know it actually got better?*
+
+I love writing software and building hardware. I still get excited about a good packet capture and have spent an unreasonable amount of time trying to figure out why two perfectly good devices refuse to talk to each other.
 
 Outside of work, I'm usually building something, reverse engineering something, or putting an engine in a vehicle it has absolutely no business being in. My daily driver is closing in on 300,000 miles, so apparently I take uptime seriously in the garage, too.
 
