@@ -28,7 +28,7 @@ That question led me to develop a dynamic approach to bandwidth consumption limi
 
 <a href="https://emviary.majjix.com/"><img src="assets/emviary.jpg" alt="Emviary, my wooden e-paper frame showing an American crow and a mallard" width="46%"></a> <a href="https://egauge.majjix.com/"><img src="assets/egauge.webp" alt="eGauge product illustration with the gear and engine speed display" width="52%"></a>
 
-**[Emviary](https://emviary.majjix.com/)** started as a gift. I wanted a picture frame that could bring a little of Colorado indoors. It uses local bird sightings to help choose the artwork, updates an e-paper display, and spends most of its life asleep. Pull the battery and the birds stay right where they are. [Source](https://github.com/lstepnio/Emviary)
+**[Emviary](https://emviary.majjix.com/)** started as a gift for a girl I love. I wanted to bring a little of Colorado indoors for her. The frame uses local bird sightings to help choose the artwork, updates its e-paper display, and spends most of its life asleep. Pull the battery and the birds stay right where they are. [Source](https://github.com/lstepnio/Emviary)
 
 Putting a Hemi in a Jeep creates some interesting problems. One of mine was getting engine and transmission data from two separate diagnostic ports onto a single gauge. Somewhere along the way, that turned into **[eGauge](https://egauge.majjix.com/)**, a standalone OBD-II gauge with its own Android companion app. [Source](https://github.com/lstepnio/ESP32OBD2)
 
