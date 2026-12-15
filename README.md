@@ -18,8 +18,6 @@ These days, I lead some pretty awesome engineering and operations teams. I love 
 
 Lately, I've been building out my own on-prem AI infrastructure, running local language models, experimenting with agents, and benchmarking them against cloud models for accuracy, performance, and cost.
 
-I built [**SudoAI**](https://github.com/lstepnio/SudoAI) because I can usually remember that we made a decision. Good luck getting me to remember which meeting.
-
 ### From the workbench
 
 <a href="https://emviary.majjix.com/"><img src="assets/emviary.jpg" alt="Emviary, my wooden e-paper frame showing an American crow and a mallard" width="46%"></a> <a href="https://egauge.majjix.com/"><img src="assets/egauge.webp" alt="eGauge product illustration with the gear and engine speed display" width="52%"></a>
