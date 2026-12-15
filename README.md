@@ -12,7 +12,7 @@ My other interests include Linux, embedded software, software-defined radio (SDR
 
 ### Telecom patents
 
-Why should a data cap stay fixed when network usage changes? My co-inventors and I developed a way to adjust data limits based on average subscriber usage and the share of subscribers who exceed a threshold.
+Why should a data cap stay fixed when network usage changes? I came up with a way to adjust data limits based on average subscriber usage and the share of subscribers who exceed a threshold.
 
 That work led to two U.S. patents for **Dynamic Bandwidth Service Limits** — [11,523,002 (2022)](https://patents.google.com/patent/US11523002B2/en) and [12,052,385 (2024)](https://patents.google.com/patent/US12052385B2/en).
 
