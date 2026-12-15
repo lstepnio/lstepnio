@@ -2,7 +2,11 @@
 
 ## Packets, pixels, and practical inventions.
 
-I'm Luke, a Colorado-based engineering leader who still likes a good packet capture. I build network tools, small devices, and self-hosted software. Lately I've been experimenting with on-prem AI.
+I'm Luke, a Colorado-based engineering leader who still likes a good packet capture. I build network tools, small devices, and self-hosted software.
+
+I'm also a car guy. I like reverse engineering and modifying automotive hardware and software, and I have a soft spot for putting engines in vehicles they were never meant for.
+
+My other interests include Linux, embedded software, software-defined radio (SDR), and customer premises equipment (CPE). Lately I've been experimenting with on-prem AI.
 
 ### Selected projects
 
