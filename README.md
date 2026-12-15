@@ -12,7 +12,9 @@ I also have a couple of U.S. patents that came from questioning why data caps sh
 
 [US 11,523,002](https://patents.google.com/patent/US11523002B2/en) · [US 12,052,385](https://patents.google.com/patent/US12052385B2/en)
 
-These days, I lead some pretty awesome engineering and operations teams. I love writing software, building hardware, and digging through telemetry. I'm a big believer in continuous improvement and still get excited about a good packet capture.
+These days, I lead some pretty awesome engineering and operations teams. I love helping cool people solve hard problems.
+
+I also love writing software, building hardware, and digging through telemetry. I'm a big believer in continuous improvement and still get excited about a good packet capture.
 
 ### What I'm building with AI
 
