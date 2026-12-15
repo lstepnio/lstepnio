@@ -16,6 +16,8 @@ These days, I lead some pretty awesome engineering and operations teams. I love 
 
 I also love writing software, building hardware, and digging through telemetry. I'm a big believer in continuous improvement and still get excited about a good packet capture.
 
+I'm a security nerd, too. I love figuring out how to prevent cable modem cloning and IP spoofing. When a new CVE comes out, I want to know where we're exposed, how to mitigate the risk, and how to prove it worked.
+
 ### What I'm building with AI
 
 Lately, I've been building out my own on-prem AI infrastructure, running local language models, experimenting with agents, and benchmarking them against cloud models for accuracy, performance, and cost.
