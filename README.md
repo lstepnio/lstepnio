@@ -8,11 +8,11 @@ I helped bring high-speed internet to the U.S. I've built routers, video set-top
 
 I've jumped fences, diverted fuel to generators during a hurricane, earned a couple of telecom patents, and spent an unreasonable amount of time staring at packets.
 
-I now lead some pretty awesome engineering and operations teams. I still build things, break things, and occasionally put engines in vehicles they have absolutely no business being in.
+I now lead some pretty awesome engineering and operations teams. My daily driver is closing in on 300,000 miles, so I guess I take uptime seriously even in the garage.
+
+I still build things, break things, and occasionally put engines in vehicles they have absolutely no business being in.
 
 I love what I do, and I approach life with *Awe*.
-
-My daily driver is closing in on 300,000 miles.
 
 ### From the workbench
 
